@@ -21,12 +21,14 @@ frontend/  React app (Vite)
 
 ## Running locally
 
-You need **Python 3.11+** and **Node 18+**.
+You need **Python 3.10+** and **Node 18+**. On macOS the system Python is 3.9 — use `python3.13` from Homebrew (`brew install python@3.13`).
 
 ### 1. Backend
 
 ```bash
 cd backend
+python3.13 -m venv venv
+source venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
